@@ -1,0 +1,126 @@
+/* Reading Tracker */
+/* style.css */
+/* k.burke */
+
+/* general display styling */
+body {
+    background-color: #F5F0E8; /* tan */
+    color: #333333; /* text color */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* website header */
+header {
+    background-color: #354F52;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* title page heading */
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* title page paragraph wording */
+header p {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+/* main body */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* section breaks */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* section headers */
+section h2 {
+    color: #354F52; /* forest green */
+    margin-top: 0;
+}
+
+/* footer */
+footer {
+    background-color: #354F52;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* book form */
+#book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* form label */
+#book-form label {
+    font-weight: bold;
+    color:#354F52
+}
+
+/* input fields - dropdown menu */
+#book-form input,
+#book-form select {
+    padding: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 1px solid #CCCCCC;
+    border-radius: 12px;
+    background-color: white;
+    color:#333333;
+}
+
+/* input focus effect */
+#book-form input:focus,
+#book-form select:focus {
+    border-color: #354F52;
+    outline: 4px solid #94b6ba;
+    outline-offset: 2px;
+}
+
+/* add book button */
+#book-form button {
+    background-color: #354F52;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, color 0.3 ease;
+}
+
+/* button hover */
+#book-form button:hover {
+    background-color: #94b6ba;
+    color: #354F52;
+}
+
+/* button keyboard focus effect */
+#book-form button:focus-visible {
+    outline: 4px solid #94b6ba;
+    outline-offset: 2px;
+}

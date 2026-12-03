@@ -1,0 +1,87 @@
+<!--Reading Tracker-->
+<!--index.html-->
+<!--k.burke-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!--Website Header-->
+<body>
+    <header>
+        <h1>Reading Tracker</h1>
+        <p>Tracking my reading, one page at a time.</p>
+    </header>
+
+
+<!--main program header-->
+<main>
+    <section>
+        <h2>Welcome to My Library</h2>
+        <p>
+            This site will help me organize and keep track of the books that I have read,
+            am currently reading, and what I want to read next.
+        </p>
+    </section>
+
+    <!--book form-->
+    <section>
+        <h2>Add a Book</h2>
+
+        <form id="book-form">
+
+            <label for="book-title">Book Title:</label>
+            <input type="text" id="book-title" required>
+
+            <label for="book-author">Author:</label>
+            <input type="text" id="book-author" required>
+
+            <label for="reading-status">Reading Status:</label>
+            <select id="reading-status">
+                <option value="to-be-read">TBR</option>
+                <option value="currently-reading">Currently Reading</option>
+                <option value="read">Read</option>
+            </select>
+
+            <button type="submit">Add Book</button>
+
+        </form>
+    </section>
+
+    <!--main reading list-->
+     <section>
+            <h2 id="reading-list-heading">My Reading List</h2>
+
+            <!--currently reading-->
+            <h3>Currently Reading</h3>
+            <div id="currently-reading-list">
+                <p>No books added yet. Let's start reading!</p>
+            </div>
+
+            <h3>Read</h3>
+            <div id="read-list">
+                <p>No books read yet.</p>
+            </div>
+
+            <h3>TBR</h3>
+            <div id="to-be-read-list">
+                <p>No booked added to TBR yet.</p>
+            </div>
+
+        </section>
+    </main>
+    
+    <!--signature on page-->
+    <footer>
+        <p>Created by K. Burke | Web Development Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
